@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce User Behaviour Analytics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🛒 E-Commerce Analytics</div>
+
+        <div class="nav-links">
+            <a href="#dashboard">Dashboard</a>
+            <a href="#prediction">Prediction</a>
+            <a href="#analytics">Analytics</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div>
+            <h1>E-Commerce User Behaviour Analytics</h1>
+            <p>
+                Analyze customer behaviour and predict whether a user
+                is likely to make a purchase using Machine Learning.
+            </p>
+
+            <button onclick="scrollToPrediction()">
+                Try Prediction
+            </button>
+        </div>
+    </section>
+
+    <section id="dashboard" class="container">
+
+        <h2>Dashboard Overview</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icon">👥</div>
+                <h3>10,537</h3>
+                <p>Unique Users</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🖥️</div>
+                <h3>12,438</h3>
+                <p>Total Sessions</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">👀</div>
+                <h3>48,963</h3>
+                <p>Product Views</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">💰</div>
+                <h3>568</h3>
+                <p>Purchases</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="analytics" class="container">
+
+        <h2>User Behaviour</h2>
+
+        <div class="analytics-grid">
+
+            <div class="chart-card">
+                <h3>Customer Activity</h3>
+
+                <div class="bar-container">
+
+                    <div class="bar-item">
+                        <span>Views</span>
+                        <div class="bar">
+                            <div class="bar-fill views"></div>
+                        </div>
+                        <b>48,963</b>
+                    </div>
+
+                    <div class="bar-item">
+                        <span>Cart</span>
+                        <div class="bar">
+                            <div class="bar-fill cart"></div>
+                        </div>
+                        <b>468</b>
+                    </div>
+
+                    <div class="bar-item">
+                        <span>Purchase</span>
+                        <div class="bar">
+                            <div class="bar-fill purchase"></div>
+                        </div>
+                        <b>568</b>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="chart-card">
+                <h3>Conversion Rate</h3>
+
+                <div class="circle">
+                    <span>3.92%</span>
+                </div>
+
+                <p class="center-text">
+                    Overall Purchase Rate
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="prediction" class="prediction-section">
+
+        <div class="container">
+
+            <h2>🤖 Purchase Prediction</h2>
+
+            <p class="subtitle">
+                Enter user behaviour information to predict purchase probability.
+            </p>
+
+            <div class="prediction-box">
+
+                <div class="input-group">
+                    <label>Number of Views</label>
+                    <input
+                        type="number"
+                        id="views"
+                        placeholder="Example: 10"
+                        min="0"
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label>Number of Cart Additions</label>
+                    <input
+                        type="number"
+                        id="cart"
+                        placeholder="Example: 2"
+                        min="0"
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label>Previous Purchases</label>
+                    <input
+                        type="number"
+                        id="purchases"
+                        placeholder="Example: 1"
+                        min="0"
+                    >
+                </div>
+
+                <button class="predict-btn" onclick="predictPurchase()">
+                    Predict Purchase
+                </button>
+
+                <div id="result" class="result hidden">
+
+                    <h3 id="predictionText">
+                        Prediction
+                    </h3>
+
+                    <p id="probabilityText">
+                        Probability
+                    </p>
+
+                    <div class="confidence">
+                        Confidence:
+                        <span id="confidenceText">-</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>
+            © 2026 E-Commerce User Behaviour Analytics |
+            Machine Learning Project
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
